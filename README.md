@@ -4,9 +4,10 @@
 
 Пишу на Python, JavaScript, PHP, Rust, C, C++ и C#. Автоматизирую задачи на Bash и PowerShell, работаю с SQL.
 
-![GEOINT](https://img.shields.io/badge/GEOINT-1F7A8C?style=flat-square)
-![OSINT](https://img.shields.io/badge/OSINT-6F42C1?style=flat-square)
 ![Pentest](https://img.shields.io/badge/Pentest-C0392B?style=flat-square)
+![OSINT](https://img.shields.io/badge/OSINT-6F42C1?style=flat-square)
+![GEOINT](https://img.shields.io/badge/GEOINT-1F7A8C?style=flat-square)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
@@ -20,4 +21,4 @@
 
 ### Связь
 
-Telegram: [@seerainq](https://t.me/seerainq) Discord: seerainq
+Telegram: [@seerainq](https://t.me/seerainq) · Discord: seerainq
