@@ -1,9 +1,10 @@
 ## seerainq
 
-Работаю в сфере кибербезопасности, занимаюсь пентестом , osint и geonit. Стаж более 3 лет.
+Работаю в сфере кибербезопасности, занимаюсь пентестом , osint и geonit. 
 
 Пишу на Python, JavaScript, PHP, Rust, C, C++ и C#. Автоматизирую задачи на Bash и PowerShell, работаю с SQL.
 
+![GEOINT](https://img.shields.io/badge/GEOINT-1F7A8C?style=flat-square)
 ![OSINT](https://img.shields.io/badge/OSINT-6F42C1?style=flat-square)
 ![Pentest](https://img.shields.io/badge/Pentest-C0392B?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
