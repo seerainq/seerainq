@@ -1,5 +1,7 @@
 ## seerainq
 
+Работаю в сфере кибербезопасности, занимаюсь пентестом. Стаж более 3 лет.
+
 Пишу на Python, JavaScript, PHP, Rust, C, C++ и C#. Автоматизирую задачи на Bash и PowerShell, работаю с SQL.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
