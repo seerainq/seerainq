@@ -19,6 +19,10 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
 
+### Проекты
+
+**[CodeRTU](https://github.com/seerainq/Codertu)**: учебный сайт о Python, JavaScript и C++ со сравнением языков, курсами и тестом. Открыть: [codertu.ru](https://codertu.ru)
+
 ### Связь
 
 Telegram: [@seerainq](https://t.me/seerainq) · Discord: seerainq
