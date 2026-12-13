@@ -28,7 +28,7 @@
 - **Пентест:** Kali Linux, Nmap, Burp Suite, Wireshark
 - **OSINT:** Google Dorks, Maltego
 - **GEOINT:** Google Earth, Overpass Turbo, ExifTool
-- **Заметки и схемы:** Obsidian, Miro
+- **Заметки и схемы:** Obsidian, Miro, Whiteboard
 
 ### Связь
 
