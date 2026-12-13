@@ -23,6 +23,13 @@
 
 **[CodeRTU](https://github.com/seerainq/Codertu)**: учебный сайт о Python, JavaScript и C++ со сравнением языков, курсами и тестом. Открыть: [codertu.ru](https://codertu.ru)
 
+### Инструменты
+
+- **Пентест:** Kali Linux, Nmap, Burp Suite, Wireshark
+- **OSINT:** Google Dorks, Maltego
+- **GEOINT:** Google Earth, Overpass Turbo, ExifTool
+- **Заметки и схемы:** Obsidian, Miro
+
 ### Связь
 
 Telegram: [@seerainq](https://t.me/seerainq) · Discord: seerainq
